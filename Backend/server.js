@@ -1,6 +1,7 @@
 const express = require("express");
 const dotenv = require("dotenv");
 const path = require("path"); 
+const cors = require("cors");
 
 dotenv.config({
   path: path.join(__dirname, ".env")
